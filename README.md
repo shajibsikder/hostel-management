@@ -1,11 +1,11 @@
 
-# Smart Hostel Management System
+## Smart Hostel Management System
 
 A web-based Hostel Management System developed using **PHP, MySQL, HTML5, CSS3, and JavaScript**. The application helps educational institutions and hostel administrators manage student records, room allocations, fee payments, complaints, leave requests, visitors, staff, and announcements through a centralized platform.
 
-## Key Features
+### Key Features
 
-### Admin Panel
+#### Admin Panel
 - Dashboard with hostel statistics and operational overview.
 - Manage student registrations, approvals, profiles, and records.
 - Create, update, and manage hostel rooms.
@@ -18,7 +18,7 @@ A web-based Hostel Management System developed using **PHP, MySQL, HTML5, CSS3, 
 - Manage hostel staff and visitor records.
 - Publish, pin, and manage hostel notices and announcements.
 
-### Student Panel
+#### Student Panel
 - Personalized student dashboard.
 - View and update profile information.
 - Check assigned room and roommate details.
@@ -27,7 +27,7 @@ A web-based Hostel Management System developed using **PHP, MySQL, HTML5, CSS3, 
 - View hostel notices and announcements.
 - Access relevant hostel information.
 
-## Technology Stack
+### Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -38,7 +38,7 @@ A web-based Hostel Management System developed using **PHP, MySQL, HTML5, CSS3, 
 | Email Service | PHPMailer, SMTP |
 | Development Environment | XAMPP, Apache, MySQL |
 
-## Project Architecture
+### Project Architecture
 
 The application follows a structured PHP-based architecture with separate administrative and student interfaces.
 
@@ -46,9 +46,9 @@ The application follows a structured PHP-based architecture with separate admini
 - **Student Panel:** Provides students with access to their hostel information and services.
 - **Database:** Stores student, room, payment, complaint, leave, visitor, staff, and notice records.
 
-## Installation & Setup
+### Installation & Setup
 
-### Prerequisites
+#### Prerequisites
 
 - PHP (compatible with the project code).
 - MySQL or MariaDB.
@@ -56,13 +56,13 @@ The application follows a structured PHP-based architecture with separate admini
 - XAMPP, WAMP, or another compatible PHP environment.
 - phpMyAdmin for database management.
 
-### 1. Clone the Repository
+#### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/shajibsikder/hostel-management.git
 ```
 
-### 2. Move the Project
+#### 2. Move the Project
 
 Place the project folder inside your web server's document root.
 
@@ -72,7 +72,7 @@ For XAMPP:
 C:\xampp\htdocs\hostel-management
 ```
 
-### 3. Create the Database
+#### 3. Create the Database
 
 1. Start Apache and MySQL.
 2. Open phpMyAdmin.
@@ -83,7 +83,7 @@ C:\xampp\htdocs\hostel-management
 database/smart_hostel_management.sql
 ```
 
-### 4. Configure Database Connection
+#### 4. Configure Database Connection
 
 Open the database configuration file:
 
@@ -103,7 +103,7 @@ $port = 3306;
 
 > Make sure the configuration matches the actual variables and database setup used in your project.
 
-### 5. Run the Application
+#### 5. Run the Application
 
 Start Apache and MySQL, then open the following URL in your browser:
 
@@ -113,7 +113,7 @@ http://localhost/hostel-management/
 
 The application should now be accessible in your local development environment.
 
-## Database
+### Database
 
 The project includes an SQL database file containing the database structure and, if provided, sample records.
 
@@ -122,17 +122,6 @@ database/smart_hostel_management.sql
 ```
 
 Import this file into MySQL or MariaDB before running the application.
-
-## Developer
-
-**Md. Shajib Sikder**  
-Full-Stack Web Developer
-
-- **GitHub:** [github.com/shajibsikder](https://github.com/shajibsikder)
-- **LinkedIn:** [linkedin.com/in/shajibsikder](https://www.linkedin.com/in/shajibsikder/)
-- **Portfolio:** [tech.weekmotion.com](https://tech.weekmotion.com/)
-- **Facebook:** [facebook.com/shajibno1](https://www.facebook.com/shajibno1)
-- **Email:** shajibsikder11@gmail.com
 
 ## License
 
