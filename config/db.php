@@ -1,10 +1,10 @@
 <?php
 // Developer: Md. Shajib Sikder | https://github.com/shajibsikder
 
-$host = "sql105.infinityfree.com";
-$user = "if0_43749468";
-$password = "E6He4onb6cfok1";
-$database = "if0_43749468_Hostel";
+$host = "YOUR-SITE-URL";
+$user = "DB_USERNAME";
+$password = "DATABASE_PASSWARD";
+$database = "DATABASE_NAME";
 $port = 3306;
 
 $conn = mysqli_connect($host, $user, $password, $database, $port);
